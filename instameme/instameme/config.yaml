@@ -1,0 +1,39 @@
+# ---- Meme page settings -------------------------------------------------
+
+# What the page is about. Change this to anything: "gaming", "personal finance",
+# "student life", "software developers", "gym life", "German office culture"...
+niche: "relatable everyday life: work, sleep, procrastination, coffee, Mondays"
+
+# Voice of the page
+tone: "dry, self-deprecating, a bit absurd, never mean-spirited"
+
+# Language of the memes and captions
+language: "English"
+
+# Number of hashtags added under each post
+hashtags: 8
+
+# ---- Behaviour ----------------------------------------------------------
+
+# SAFETY SWITCH: while true, the bot generates memes and logs what it WOULD
+# post, but never touches Instagram. Set to false once you've checked the output.
+dry_run: true
+
+# If true, a meme is only posted after you set "approved": true on it in
+# queue/items.json (edit it right on GitHub). If false, it is fully hands-off.
+require_approval: false
+
+# How many memes to publish per run (the workflow runs twice a day by default)
+posts_per_run: 1
+
+# Keep at least this many unposted memes in the queue
+min_queue: 3
+
+# Don't reuse a template within its last N uses
+avoid_recent_templates: 30
+
+# How many of the popular templates to consider
+template_pool: 100
+
+# Claude model used to pick templates and write captions
+model: "claude-haiku-5-5"
